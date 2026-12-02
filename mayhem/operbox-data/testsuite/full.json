@@ -1,0 +1,9 @@
+{"own_opers":[
+{"id":"char_103_angel","name":"能天使","own":true,"elite":2,"level":90,"potential":6,"rarity":6,"mainSkillLevel":7,"skills":[{"id":"skchr_angel_1","level":3},{"id":"skchr_angel_2","level":3},{"id":"skchr_angel_3","level":3}],"equips":[{"id":"uniequip_002_angel","type":"X","level":3},{"id":"uniequip_003_angel","type":"Y","level":1}]},
+{"id":"char_172_svrash","name":"银灰","own":true,"elite":2,"level":60,"potential":1,"rarity":6,"mainSkillLevel":7,"skills":[{"id":"skchr_svrash_1","level":0},{"id":"skchr_svrash_2","level":1},{"id":"skchr_svrash_3","level":0}],"equips":[]},
+{"id":"char_147_shining","name":"闪灵","own":true,"elite":1,"level":55,"rarity":6,"mainSkillLevel":7,"skills":[{"id":"s1","level":0}]},
+{"id":"char_112_siege","name":"推进之王","own":true,"elite":2,"level":50,"rarity":6,"mainSkillLevel":7,"skills":[{"id":"s1","level":0},{"id":"s2","level":2}]},
+{"id":"char_222_bpipe","name":"风笛","own":true,"elite":2,"level":1,"rarity":6,"mainSkillLevel":7,"skills":[],"equips":[{"id":"e","type":"B","level":2}]},
+{"id":"char_102_texas","name":"德克萨斯","own":true,"elite":1,"level":40,"rarity":5,"mainSkillLevel":4,"skills":[{"id":"s1","level":0},{"id":"s2","level":0}]},
+{"id":"char_180_amgoat","name":"艾雅法拉","own":true,"elite":2,"level":30,"rarity":6,"mainSkillLevel":7,"skills":[{"id":"s1","level":0},{"id":"s2","level":0},{"id":"s3","level":0}]}
+]}

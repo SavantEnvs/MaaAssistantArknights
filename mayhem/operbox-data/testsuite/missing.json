@@ -1,0 +1,5 @@
+{"own_opers":[
+{"id":"char_103_angel","name":"能天使","own":true,"elite":1,"level":80,"rarity":6,"mainSkillLevel":7,"skills":[{"id":"s1","level":0}]},
+{"id":"char_123_fang","name":"芬","own":true,"elite":0,"level":30,"rarity":3,"mainSkillLevel":4},
+{"id":"char_240_wyvern","name":"香草","own":false,"elite":0,"level":1,"rarity":3}
+]}

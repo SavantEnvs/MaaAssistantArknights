@@ -1,0 +1,9 @@
+project: savantenvs/MaaAssistantArknights
+target: task-params
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/task-params/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_task_params
+    libfuzzer: true
+    timeout: 10

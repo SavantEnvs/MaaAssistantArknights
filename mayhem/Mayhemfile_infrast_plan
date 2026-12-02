@@ -1,0 +1,11 @@
+project: savantenvs/MaaAssistantArknights
+target: infrast-plan
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/infrast-plan/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_infrast_plan
+    libfuzzer: true
+    # seeds are whole infrast plan files (up to ~21 KB); Mayhem's default 8192-byte cap would truncate them
+    max_length: 65536
+    timeout: 10

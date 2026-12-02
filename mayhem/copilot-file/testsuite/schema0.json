@@ -1,0 +1,119 @@
+{
+ "stage_name": "暴君",
+ "opers": [
+  {
+   "name": "重岳",
+   "role": "guard",
+   "skill": 3,
+   "skill_usage": 2,
+   "skill_times": 5,
+   "requirements": {
+    "elite": 2,
+    "level": 90,
+    "skill_level": 10,
+    "module": 1,
+    "module_level": 3,
+    "potential": 1
+   }
+  }
+ ],
+ "groups": [
+  {
+   "name": "任意正常群奶",
+   "opers": [
+    {
+     "name": "夜莺",
+     "skill": 3,
+     "skill_usage": 2
+    },
+    {
+     "name": "白面鸮",
+     "skill": 2,
+     "skill_usage": 2
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "type": "部署",
+   "kills": 0,
+   "costs": 50,
+   "cost_changes": 5,
+   "cooling": 2,
+   "elapsed_time": 1000,
+   "name": "棘刺",
+   "role": "guard",
+   "location": [
+    5,
+    5
+   ],
+   "rect": [
+    100,
+    100,
+    50,
+    50
+   ],
+   "direction": "左",
+   "skill_usage": 1,
+   "skill_times": 5,
+   "pre_delay": 0,
+   "post_delay": 0,
+   "timeout": 999999999,
+   "distance": [
+    4.5,
+    0
+   ],
+   "keep_kills": false,
+   "begin": [
+    100,
+    100,
+    50,
+    50
+   ],
+   "end": [
+    400,
+    400,
+    50,
+    50
+   ],
+   "duration": 200,
+   "extra_swipe": 1,
+   "slope_in": 10,
+   "slope_out": 10,
+   "with_pause": false,
+   "high_resolution_swipe_fix": false,
+   "doc": "下棘刺了！",
+   "doc_color": "orange"
+  },
+  {
+   "name": "任意正常群奶",
+   "location": [
+    5,
+    6
+   ],
+   "direction": "右"
+  },
+  {
+   "name": "史尔特尔",
+   "location": [
+    4,
+    5
+   ],
+   "direction": "左",
+   "doc": "你史尔特尔奶奶来啦！",
+   "doc_color": "red"
+  },
+  {
+   "type": "二倍速"
+  }
+ ],
+ "minimum_required": "v4.0",
+ "doc": {
+  "title": "低练度高成功率作业",
+  "title_color": "dark",
+  "details": "对练度要求很低balabala……",
+  "details_color": "dark"
+ },
+ "difficulty": 0
+}

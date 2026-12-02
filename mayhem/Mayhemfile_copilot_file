@@ -1,0 +1,9 @@
+project: savantenvs/MaaAssistantArknights
+target: copilot-file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/copilot-file/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_copilot_file
+    libfuzzer: true
+    timeout: 10

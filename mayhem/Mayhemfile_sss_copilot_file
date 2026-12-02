@@ -1,0 +1,11 @@
+project: savantenvs/MaaAssistantArknights
+target: sss-copilot-file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sss-copilot-file/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sss_copilot_file
+    libfuzzer: true
+    # seeds are whole SSS copilot files (up to ~42 KB); Mayhem's default 8192-byte cap would truncate them
+    max_length: 65536
+    timeout: 10

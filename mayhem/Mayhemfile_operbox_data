@@ -1,0 +1,9 @@
+project: savantenvs/MaaAssistantArknights
+target: operbox-data
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/operbox-data/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_operbox_data
+    libfuzzer: true
+    timeout: 10
